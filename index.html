@@ -3,62 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Título de Landing Page Profesional</title>
+    <title>Landing Page Profesional - Neon Edition</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <header class="hero">
-        <div class="container">
-            <h1>La Solución que tu Negocio Necesita para Crecer</h1>
-            <p class="subtitle">Transformamos ideas complejas en resultados simples y tangibles.</p>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#hero" class="logo">Mi Marca</a>
+            <button class="menu-toggle" aria-label="Abrir Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#quienes-somos">Quienes Somos</a></li>
+                <li><a href="#servicios">Productos y Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1 class="neon-pulse">La Solución que tu Negocio Necesita para Crecer</h1>
+                <p class="subtitle">Transformamos ideas complejas en resultados simples y tangibles.</p>
+                
+                <form class="cta-form">
+                    <input type="email" placeholder="Ingresa tu Email" required>
+                    <button type="submit" class="cta-button">¡Empieza Hoy!</button>
+                </form>
+                <p class="small-print">Sin tarjeta de crédito. Prueba gratuita de 7 días.</p>
+            </div>
             
-            <form class="cta-form">
-                <input type="email" placeholder="Ingresa tu Email" required>
-                <button type="submit" class="cta-button">¡Empieza Hoy!</button>
-            </form>
-            <p class="small-print">Sin tarjeta de crédito. Prueba gratuita de 7 días.</p>
+            <div class="hero-image-container">
+                <img src="https://iili.io/fx8ge7R.png" alt="Imagen de impacto del producto/servicio" class="hero-image">
+            </div>
         </div>
     </header>
 
-    <section class="features">
+    <section id="quienes-somos" class="section">
         <div class="container">
-            <h2>Por Qué Elegirnos</h2>
+            <h2 class="neon-pulse">Nuestra Misión</h2>
+            <p>Somos un equipo dedicado a ofrecer soluciones digitales de alta calidad, enfocados en el rendimiento y la experiencia de usuario. Nuestra pasión es tu éxito.</p>
+            </div>
+    </section>
+
+    <section id="servicios" class="features section light-bg">
+        <div class="container">
+            <h2 class="neon-pulse">Productos y Servicios Destacados</h2>
             <div class="feature-grid">
                 <div class="feature-item">
-                    <h3>Rendimiento Superior</h3>
-                    <p>Optimización completa para una velocidad de carga máxima en cualquier dispositivo.</p>
+                    <h3>Landing Pages</h3>
+                    <p>Diseño y desarrollo de páginas de aterrizaje optimizadas para la conversión.</p>
                 </div>
                 <div class="feature-item">
-                    <h3>Diseño Adaptativo</h3>
-                    <p>Funciona perfectamente en móviles, tabletas y computadoras de escritorio (Responsive Design).</p>
+                    <h3>Webs Corporativas</h3>
+                    <p>Soluciones web completas para establecer la presencia digital de tu marca.</p>
                 </div>
                 <div class="feature-item">
-                    <h3>Soporte 24/7</h3>
-                    <p>Nuestro equipo está listo para asistirte en cualquier momento que lo necesites.</p>
+                    <h3>Consultoría SEO</h3>
+                    <p>Estrategias para mejorar tu posicionamiento en Google y atraer tráfico orgánico.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2 class="neon-pulse">Nuestros Últimos Proyectos (Galería)</h2>
+            <p>Pronto añadiremos más ejemplos. ¡Mira cómo podemos transformar tu marca!</p>
+            <div class="gallery-grid">
+                </div>
+        </div>
+    </section>
+
     <section class="final-cta">
         <div class="container">
-            <h2>¿Listo para dar el siguiente paso?</h2>
+            <h2 class="neon-pulse">¿Listo para dar el siguiente paso?</h2>
             <p>Únete a cientos de empresas que ya están transformando su presencia online.</p>
-            <a href="#top" class="cta-button secondary-button">Solicita tu Demo Gratis</a>
+            <a href="#hero" class="cta-button secondary-button">Solicita tu Demo Gratis</a>
         </div>
     </section>
 
     <footer>
-        <div class="container">
+        <div class="container footer-content">
+            <img src="https://iili.io/fx8ge7R.png" alt="Logo Footer" class="footer-logo">
             <p>&copy; 2025 Nombre de la Empresa. Todos los derechos reservados.</p>
-            <nav>
+            <nav class="footer-nav">
                 <a href="#">Política de Privacidad</a> | 
                 <a href="#">Términos de Servicio</a>
             </nav>
         </div>
     </footer>
+    
+    <a href="https://wa.me/TUNUMERO?text=Hola,%20me%20interesa%20la%20landing%20page" target="_blank" class="whatsapp-button neon-pulse" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
+    <script>
+        // Lógica simple de JavaScript para el menú hamburguesa
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-links a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            })
+        });
+    </script>
 </body>
 </html>
