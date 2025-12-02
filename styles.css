@@ -1,0 +1,168 @@
+/* RESET BÁSICO Y FUENTE */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/* ESTILOS GLOBALES DE BOTONES */
+.cta-button {
+    background-color: #007bff; /* Azul primario */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+.secondary-button {
+    background-color: #28a745; /* Verde secundario */
+}
+
+.secondary-button:hover {
+    background-color: #1e7e34;
+}
+
+/* 🌟 HERO (SECCIÓN PRINCIPAL) */
+.hero {
+    background-color: #e9ecef;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.hero .subtitle {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* FORMULARIO CTA */
+.cta-form input[type="email"] {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 60%;
+    max-width: 300px;
+    margin-right: 10px;
+    box-sizing: border-box;
+}
+
+.hero .small-print {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* 🛠️ CARACTERÍSTICAS */
+.features {
+    text-align: center;
+    background-color: white;
+    padding: 60px 0;
+}
+
+.features h2 {
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.feature-item {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item h3 {
+    color: #007bff;
+    margin-top: 0;
+}
+
+/* 📞 LLAMADA FINAL A LA ACCIÓN */
+.final-cta {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.final-cta h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.final-cta p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+footer nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+/* RESPONSIVIDAD (para móviles) */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5em;
+    }
+
+    .hero .subtitle {
+        font-size: 1.2em;
+    }
+    
+    .feature-grid {
+        flex-direction: column; /* Apila las características en móviles */
+    }
+
+    .cta-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-form input[type="email"], .cta-button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
